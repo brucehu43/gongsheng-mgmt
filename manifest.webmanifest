@@ -9,8 +9,8 @@
   "dir": "ltr",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#F7F7F4",
-  "theme_color": "#F7F7F4",
+  "background_color": "#FAF6EC",
+  "theme_color": "#0B1A40",
   "categories": [
     "business",
     "productivity"
